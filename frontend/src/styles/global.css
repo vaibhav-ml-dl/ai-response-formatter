@@ -1,16 +1,40 @@
 @import "tailwindcss";
 
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html{
-  scroll-behavior:smooth;
+    scroll-behavior:smooth;
 }
 
 body{
-  background:#ffffff;
-  color:#0f172a;
+    font-family:'Inter',sans-serif;
+    background:#F8FAFC;
+    color:#0F172A;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+textarea{
+    resize:none;
+    font:inherit;
+}
+
+input{
+    font:inherit;
 }
